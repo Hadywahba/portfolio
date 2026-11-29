@@ -1,9 +1,28 @@
 export const projects = [
   {
+    icon: '/images/novaline.png',
+    label: 'NovaLine',
+    text: "NovaLine is Egypt's leading provider of healthcare interior solutions — medical flooring, hygienic wall systems, healthcare doors, PVC curtains, wall protection, and medical furniture for hospitals and clinics",
+    id: '1',
+    tech: [
+      'HTML',
+      'CSS',
+      'Next.js',
+      'next-intl',
+      'TypeScript',
+      'Tailwind CSS',
+      'React Hook Form',
+      'Zod',
+      'shadcn',
+      'React Query',
+    ],
+    link: 'https://www.novaline-eg.com/en',
+  },
+  {
     icon: '/images/manarah.png',
     label: 'Al Manara',
     text: 'Al Manara is a modern corporate website that presents the company’s sectors, services, and vision through a clean, responsive, and multilingual experience.',
-    id: '1',
+    id: '2',
     tech: [
       'HTML',
       'CSS',
@@ -24,7 +43,7 @@ export const projects = [
     icon: '/images/power-fit.png',
     label: 'Power-Fit',
     text: 'Super Fitness is a modern fitness platform designed to help users achieve their health and workout goals through personalized training programs, effective exercises, and a motivating user experience',
-    id: '2',
+    id: '3',
     tech: [
       'HTML',
       'CSS',
@@ -45,7 +64,7 @@ export const projects = [
     icon: '/images/rose.png',
     label: 'Rose',
     text: 'Rose is an elegant e-commerce platform specialized in flowers, making it easy to browse, select, and send beautiful floral arrangements',
-    id: '3',
+    id: '4',
     tech: [
       'HTML',
       'CSS',
@@ -69,7 +88,7 @@ export const projects = [
     icon: '/images/amer.png',
     label: 'Amer Plus',
     text: 'Amer Plus is an educational platform offering students comprehensive lessons, practice exams, and video tutorials to support learning and academic success.',
-    id: '4',
+    id: '5',
     tech: [
       'HTML',
       'CSS',
@@ -88,7 +107,7 @@ export const projects = [
     icon: '/images/exam.png',
     label: 'Exam App',
     text: 'A comprehensive exam management system built with Next.js 14, featuring authentication, exam creation, and result tracking.',
-    id: '5',
+    id: '6',
     tech: [
       'HTML',
       'CSS',
@@ -110,7 +129,7 @@ export const projects = [
     icon: '/images/post-pilot.png',
     label: 'PostPilot Landing page',
     text: 'A modern, animated landing page built with smooth scroll interactions, Swiper sliders, and Framer Motion animations.',
-    id: '6',
+    id: '7',
     tech: [
       'HTML',
       'CSS',

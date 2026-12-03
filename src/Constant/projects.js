@@ -1,5 +1,6 @@
 export const projects = [
   {
+    type: 'frontend',
     icon: '/images/novaline.png',
     label: 'NovaLine',
     text: "NovaLine is Egypt's leading provider of healthcare interior solutions — medical flooring, hygienic wall systems, healthcare doors, PVC curtains, wall protection, and medical furniture for hospitals and clinics",
@@ -19,9 +20,10 @@ export const projects = [
     link: 'https://www.novaline-eg.com/en',
   },
   {
+    type: 'frontend',
     icon: '/images/manarah.png',
     label: 'Al Manara',
-    text: 'Al Manara is a modern corporate website that presents the company’s sectors, services, and vision through a clean, responsive, and multilingual experience.',
+    text: 'Al Manara is a modern corporate website that presents the company\u2019s sectors, services, and vision through a clean, responsive, and multilingual experience.',
     id: '2',
     tech: [
       'HTML',
@@ -40,6 +42,7 @@ export const projects = [
     link: 'https://almanarh.com.sa/en',
   },
   {
+    type: 'frontend',
     icon: '/images/power-fit.png',
     label: 'Power-Fit',
     text: 'Super Fitness is a modern fitness platform designed to help users achieve their health and workout goals through personalized training programs, effective exercises, and a motivating user experience',
@@ -61,6 +64,7 @@ export const projects = [
     link: 'https://power-fit-green.vercel.app/',
   },
   {
+    type: 'frontend',
     icon: '/images/rose.png',
     label: 'Rose',
     text: 'Rose is an elegant e-commerce platform specialized in flowers, making it easy to browse, select, and send beautiful floral arrangements',
@@ -85,6 +89,7 @@ export const projects = [
     repo: 'https://github.com/Hadywahba/Rose',
   },
   {
+    type: 'frontend',
     icon: '/images/amer.png',
     label: 'Amer Plus',
     text: 'Amer Plus is an educational platform offering students comprehensive lessons, practice exams, and video tutorials to support learning and academic success.',
@@ -104,6 +109,7 @@ export const projects = [
     link: 'https://amer-plus.com/',
   },
   {
+    type: 'frontend',
     icon: '/images/exam.png',
     label: 'Exam App',
     text: 'A comprehensive exam management system built with Next.js 14, featuring authentication, exam creation, and result tracking.',
@@ -126,6 +132,7 @@ export const projects = [
     repo: 'https://github.com/Hadywahba/exam-app',
   },
   {
+    type: 'frontend',
     icon: '/images/post-pilot.png',
     label: 'PostPilot Landing page',
     text: 'A modern, animated landing page built with smooth scroll interactions, Swiper sliders, and Framer Motion animations.',
@@ -142,25 +149,8 @@ export const projects = [
     link: 'https://post-pilot-eta.vercel.app/',
     repo: 'https://github.com/Hadywahba/Post-Pilot',
   },
-  // {
-  //   icon: '/images/social-app.png',
-  //   label: 'Social Media App',
-  //   text: 'Built an intuitive e-commerce platform with smooth product browsing and secure checkout',
-  //   id: '7',
-  //   tech: [
-  //     'HTML',
-  //     'CSS',
-  //     'MUI',
-  //     'Next.js',
-  //     'TypeScript',
-  //     'REST API',
-  //     'Redux Toolkit',
-  //     'React icons',
-  //   ],
-  //   link: 'https://social-app-five-delta.vercel.app/login',
-  //   repo: 'https://github.com/Hadywahba/Social-APP',
-  // },
   {
+    type: 'frontend',
     icon: '/images/THINK-UP.png',
     label: 'ThinkUp',
     text: 'Note-taking app designed for easy creation, organization, and management of notes, featuring a clean interface and smooth user experience',
@@ -183,6 +173,7 @@ export const projects = [
     repo: 'https://github.com/Hadywahba/Note-App',
   },
   {
+    type: 'frontend',
     icon: '/images/Macbook-Air.png',
     label: ' Fresh Cart | E-commerce website for products. ',
     text: 'Integrated a seamless e-commerce platform for easy browsing and secure purchasing of products. ',
@@ -202,8 +193,8 @@ export const projects = [
     link: 'https://fresh-cart-red-eight.vercel.app/',
     repo: 'https://github.com/Hadywahba/Fresh-Cart',
   },
-
   {
+    type: 'frontend',
     icon: '/images/menu.png',
     label: 'Yummy',
     text: 'Web application for restaurants that allows users to select their favorite recipes and save them to their favorites list.',
@@ -221,6 +212,7 @@ export const projects = [
     repo: 'https://github.com/Hadywahba/Menu',
   },
   {
+    type: 'frontend',
     icon: '/images/weather.png',
     label: 'weather',
     text: 'Weather App is a web application that provides real-time weather information for 3 days in different countries with the ability to search for a specific country, Stay informed about the current temperature, wind speed, humidity, and cloud cover.',
@@ -230,6 +222,7 @@ export const projects = [
     repo: 'https://github.com/Hadywahba/weather',
   },
   {
+    type: 'frontend',
     icon: '/images/bookmark.png',
     label: 'Bookmarker',
     text: 'Bookmark is a web application that allows users to bookmark their favorite websites, it provides basic CRUD (Create, Read, Update, Delete) operations for managing bookmarks. ',
@@ -239,10 +232,10 @@ export const projects = [
     repo: 'https://github.com/Hadywahba/Bookmark',
   },
   {
+    type: 'frontend',
     icon: '/images/login system.png',
     label: 'Login System',
     text: 'Login System website is a system for creating an account and logging in through it to reach the welcome page.',
-
     id: '13',
     tech: [
       'HTML',
@@ -257,10 +250,10 @@ export const projects = [
     repo: 'https://github.com/Hadywahba/login',
   },
   {
+    type: 'frontend',
     icon: '/images/Daniel.png',
     label: 'Daniel',
     text: 'A ui website is personal project.',
-
     id: '14',
     tech: [
       'HTML',
@@ -275,3 +268,6 @@ export const projects = [
     repo: 'https://github.com/Hadywahba/Daniels',
   },
 ];
+
+// Backend projects — will be added when ready
+export const backendProjects = [];
